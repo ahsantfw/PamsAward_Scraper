@@ -14351,3 +14351,497 @@ Call log:
 2026-01-21 15:20:48,922 - pams_scraper.details - INFO - Scraped details for DE-SC0025235
 2026-01-21 15:20:49,055 - pams_scraper.details - INFO - Scraped details for DE-SC0025272
 2026-01-21 15:20:49,055 - pams_scraper.details - INFO - Scraped details for DE-SC0025272
+2026-01-21 15:20:58,334 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=da6eaf87-c38a-49fb-9c02-14a0073f10ae&rtc=24&PRoleId=10: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=da6eaf87-c38a-49fb-9c02-14a0073f10ae&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=da6eaf87-c38a-49fb-9c02-14a0073f10ae&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:20:58,334 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=da6eaf87-c38a-49fb-9c02-14a0073f10ae&rtc=24&PRoleId=10: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=da6eaf87-c38a-49fb-9c02-14a0073f10ae&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=da6eaf87-c38a-49fb-9c02-14a0073f10ae&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:20:58,340 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=417cf712-b5ef-47b6-8d89-e8d96e040325&rtc=24&PRoleId=10: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=417cf712-b5ef-47b6-8d89-e8d96e040325&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=417cf712-b5ef-47b6-8d89-e8d96e040325&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:20:58,340 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=417cf712-b5ef-47b6-8d89-e8d96e040325&rtc=24&PRoleId=10: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=417cf712-b5ef-47b6-8d89-e8d96e040325&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=417cf712-b5ef-47b6-8d89-e8d96e040325&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:20:58,486 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_1486.png
+2026-01-21 15:20:58,486 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_1486.png
+2026-01-21 15:20:58,486 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=da6eaf87-c38a-49fb-9c02-14a0073f10ae&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:20:58,486 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=da6eaf87-c38a-49fb-9c02-14a0073f10ae&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:20:58,486 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_4877.png
+2026-01-21 15:20:58,486 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_4877.png
+2026-01-21 15:20:58,486 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=417cf712-b5ef-47b6-8d89-e8d96e040325&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:20:58,486 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=417cf712-b5ef-47b6-8d89-e8d96e040325&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:21:12,017 - pams_scraper.details - INFO - Scraped details for DE-SC0025361
+2026-01-21 15:21:12,017 - pams_scraper.details - INFO - Scraped details for DE-SC0025361
+2026-01-21 15:21:30,739 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=417cf712-b5ef-47b6-8d89-e8d96e040325&rtc=24&PRoleId=10: Page.goto: net::ERR_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=417cf712-b5ef-47b6-8d89-e8d96e040325&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=417cf712-b5ef-47b6-8d89-e8d96e040325&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:21:30,739 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=417cf712-b5ef-47b6-8d89-e8d96e040325&rtc=24&PRoleId=10: Page.goto: net::ERR_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=417cf712-b5ef-47b6-8d89-e8d96e040325&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=417cf712-b5ef-47b6-8d89-e8d96e040325&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:21:30,877 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_1_4877.png
+2026-01-21 15:21:30,877 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_1_4877.png
+2026-01-21 15:21:30,877 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=417cf712-b5ef-47b6-8d89-e8d96e040325&rtc=24&PRoleId=10 (attempt 2/3)
+2026-01-21 15:21:30,877 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=417cf712-b5ef-47b6-8d89-e8d96e040325&rtc=24&PRoleId=10 (attempt 2/3)
+2026-01-21 15:21:41,441 - pams_scraper.details - INFO - Scraped details for DE-SC0025253
+2026-01-21 15:21:41,441 - pams_scraper.details - INFO - Scraped details for DE-SC0025253
+2026-01-21 15:21:41,458 - pams_scraper.details - INFO - Batch complete. Total details: 72
+2026-01-21 15:21:41,458 - pams_scraper.details - INFO - Batch complete. Total details: 72
+2026-01-21 15:21:41,458 - pams_scraper.details - INFO - Processing batch 10 (8 pages)
+2026-01-21 15:21:41,458 - pams_scraper.details - INFO - Processing batch 10 (8 pages)
+2026-01-21 15:21:53,257 - pams_scraper.details - INFO - Scraped details for DE-SC0020342
+2026-01-21 15:21:53,257 - pams_scraper.details - INFO - Scraped details for DE-SC0020342
+2026-01-21 15:21:53,549 - pams_scraper.details - INFO - Scraped details for DE-SC0025465
+2026-01-21 15:21:53,549 - pams_scraper.details - INFO - Scraped details for DE-SC0025465
+2026-01-21 15:21:57,503 - pams_scraper.details - INFO - Scraped details for DE-SC0023402
+2026-01-21 15:21:57,503 - pams_scraper.details - INFO - Scraped details for DE-SC0023402
+2026-01-21 15:21:57,709 - pams_scraper.details - INFO - Scraped details for DE-SC0024390
+2026-01-21 15:21:57,709 - pams_scraper.details - INFO - Scraped details for DE-SC0024390
+2026-01-21 15:21:57,866 - pams_scraper.details - INFO - Scraped details for DE-SC0025214
+2026-01-21 15:21:57,866 - pams_scraper.details - INFO - Scraped details for DE-SC0025214
+2026-01-21 15:21:58,191 - pams_scraper.details - INFO - Scraped details for DE-SC0025215
+2026-01-21 15:21:58,191 - pams_scraper.details - INFO - Scraped details for DE-SC0025215
+2026-01-21 15:21:58,342 - pams_scraper.details - INFO - Scraped details for DE-SC0022197
+2026-01-21 15:21:58,342 - pams_scraper.details - INFO - Scraped details for DE-SC0022197
+2026-01-21 15:21:58,633 - pams_scraper.details - INFO - Scraped details for DE-SC0017741
+2026-01-21 15:21:58,633 - pams_scraper.details - INFO - Scraped details for DE-SC0017741
+2026-01-21 15:21:58,638 - pams_scraper.details - INFO - Batch complete. Total details: 80
+2026-01-21 15:21:58,638 - pams_scraper.details - INFO - Batch complete. Total details: 80
+2026-01-21 15:21:58,718 - pams_scraper.details - INFO - Saved 80 details to /Users/ahsanaftab/Dmitri/scraper/data/award_details.csv
+2026-01-21 15:21:58,718 - pams_scraper.details - INFO - Saved 80 details to /Users/ahsanaftab/Dmitri/scraper/data/award_details.csv
+2026-01-21 15:21:58,718 - pams_scraper.details - INFO - Processing chunk 44 (80 URLs)
+2026-01-21 15:21:58,718 - pams_scraper.details - INFO - Processing chunk 44 (80 URLs)
+2026-01-21 15:22:00,260 - pams_scraper.details - INFO - Processing batch 1 (8 pages)
+2026-01-21 15:22:00,260 - pams_scraper.details - INFO - Processing batch 1 (8 pages)
+2026-01-21 15:22:12,583 - pams_scraper.details - INFO - Scraped details for DE-SC0004888
+2026-01-21 15:22:12,583 - pams_scraper.details - INFO - Scraped details for DE-SC0004888
+2026-01-21 15:22:16,805 - pams_scraper.details - INFO - Scraped details for DE-SC0025184
+2026-01-21 15:22:16,805 - pams_scraper.details - INFO - Scraped details for DE-SC0025184
+2026-01-21 15:22:16,811 - pams_scraper.details - INFO - Scraped details for DE-SC0023462
+2026-01-21 15:22:16,811 - pams_scraper.details - INFO - Scraped details for DE-SC0023462
+2026-01-21 15:22:17,043 - pams_scraper.details - INFO - Scraped details for DE-SC0023281
+2026-01-21 15:22:17,043 - pams_scraper.details - INFO - Scraped details for DE-SC0023281
+2026-01-21 15:22:17,558 - pams_scraper.details - INFO - Scraped details for DE-SC0025239
+2026-01-21 15:22:17,558 - pams_scraper.details - INFO - Scraped details for DE-SC0025239
+2026-01-21 15:22:17,764 - pams_scraper.details - INFO - Scraped details for DE-SC0018938
+2026-01-21 15:22:17,764 - pams_scraper.details - INFO - Scraped details for DE-SC0018938
+2026-01-21 15:22:17,785 - pams_scraper.details - INFO - Scraped details for DE-SC0021657
+2026-01-21 15:22:17,785 - pams_scraper.details - INFO - Scraped details for DE-SC0021657
+2026-01-21 15:22:17,989 - pams_scraper.details - INFO - Scraped details for DE-SC0018618
+2026-01-21 15:22:17,989 - pams_scraper.details - INFO - Scraped details for DE-SC0018618
+2026-01-21 15:22:17,995 - pams_scraper.details - INFO - Batch complete. Total details: 8
+2026-01-21 15:22:17,995 - pams_scraper.details - INFO - Batch complete. Total details: 8
+2026-01-21 15:22:17,995 - pams_scraper.details - INFO - Processing batch 2 (8 pages)
+2026-01-21 15:22:17,995 - pams_scraper.details - INFO - Processing batch 2 (8 pages)
+2026-01-21 15:22:30,703 - pams_scraper.details - INFO - Scraped details for DE-SC0025268
+2026-01-21 15:22:30,703 - pams_scraper.details - INFO - Scraped details for DE-SC0025268
+2026-01-21 15:22:31,016 - pams_scraper.details - INFO - Scraped details for DE-SC0023229
+2026-01-21 15:22:31,016 - pams_scraper.details - INFO - Scraped details for DE-SC0023229
+2026-01-21 15:22:34,160 - pams_scraper.details - INFO - Scraped details for DE-SC0022098
+2026-01-21 15:22:34,160 - pams_scraper.details - INFO - Scraped details for DE-SC0022098
+2026-01-21 15:22:34,366 - pams_scraper.details - INFO - Scraped details for DE-SC0023316
+2026-01-21 15:22:34,366 - pams_scraper.details - INFO - Scraped details for DE-SC0023316
+2026-01-21 15:22:34,370 - pams_scraper.details - INFO - Scraped details for DE-SC0022696
+2026-01-21 15:22:34,370 - pams_scraper.details - INFO - Scraped details for DE-SC0022696
+2026-01-21 15:22:35,907 - pams_scraper.details - INFO - Scraped details for DE-SC0023349
+2026-01-21 15:22:35,907 - pams_scraper.details - INFO - Scraped details for DE-SC0023349
+2026-01-21 15:22:45,136 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=a3db6bd9-f05c-4f40-b3e9-e78a65096805&rtc=24&PRoleId=10: Page.wait_for_selector: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("h3") to be visible
+
+2026-01-21 15:22:45,136 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=a3db6bd9-f05c-4f40-b3e9-e78a65096805&rtc=24&PRoleId=10: Page.wait_for_selector: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("h3") to be visible
+
+2026-01-21 15:22:45,213 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_9769.png
+2026-01-21 15:22:45,213 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_9769.png
+2026-01-21 15:22:45,213 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=a3db6bd9-f05c-4f40-b3e9-e78a65096805&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:22:45,213 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=a3db6bd9-f05c-4f40-b3e9-e78a65096805&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:22:45,413 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=ed380545-1bad-43fa-a6db-d602a9081b6e&rtc=24&PRoleId=10: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=ed380545-1bad-43fa-a6db-d602a9081b6e&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=ed380545-1bad-43fa-a6db-d602a9081b6e&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:22:45,413 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=ed380545-1bad-43fa-a6db-d602a9081b6e&rtc=24&PRoleId=10: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=ed380545-1bad-43fa-a6db-d602a9081b6e&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=ed380545-1bad-43fa-a6db-d602a9081b6e&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:22:45,529 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_2748.png
+2026-01-21 15:22:45,529 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_2748.png
+2026-01-21 15:22:45,529 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=ed380545-1bad-43fa-a6db-d602a9081b6e&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:22:45,529 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=ed380545-1bad-43fa-a6db-d602a9081b6e&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:22:55,540 - pams_scraper.details - INFO - Scraped details for DE-SC0020388
+2026-01-21 15:22:55,540 - pams_scraper.details - INFO - Scraped details for DE-SC0020388
+2026-01-21 15:23:05,171 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=a3db6bd9-f05c-4f40-b3e9-e78a65096805&rtc=24&PRoleId=10: Page.wait_for_selector: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("h3") to be visible
+
+2026-01-21 15:23:05,171 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=a3db6bd9-f05c-4f40-b3e9-e78a65096805&rtc=24&PRoleId=10: Page.wait_for_selector: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("h3") to be visible
+
+2026-01-21 15:23:05,230 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_1_9769.png
+2026-01-21 15:23:05,230 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_1_9769.png
+2026-01-21 15:23:05,231 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=a3db6bd9-f05c-4f40-b3e9-e78a65096805&rtc=24&PRoleId=10 (attempt 2/3)
+2026-01-21 15:23:05,231 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=a3db6bd9-f05c-4f40-b3e9-e78a65096805&rtc=24&PRoleId=10 (attempt 2/3)
+2026-01-21 15:23:25,235 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=a3db6bd9-f05c-4f40-b3e9-e78a65096805&rtc=24&PRoleId=10: Page.wait_for_selector: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("h3") to be visible
+
+2026-01-21 15:23:25,235 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=a3db6bd9-f05c-4f40-b3e9-e78a65096805&rtc=24&PRoleId=10: Page.wait_for_selector: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("h3") to be visible
+
+2026-01-21 15:23:25,298 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_2_9769.png
+2026-01-21 15:23:25,298 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_2_9769.png
+2026-01-21 15:23:25,298 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=a3db6bd9-f05c-4f40-b3e9-e78a65096805&rtc=24&PRoleId=10 (attempt 3/3)
+2026-01-21 15:23:25,298 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=a3db6bd9-f05c-4f40-b3e9-e78a65096805&rtc=24&PRoleId=10 (attempt 3/3)
+2026-01-21 15:23:45,454 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=a3db6bd9-f05c-4f40-b3e9-e78a65096805&rtc=24&PRoleId=10: Page.wait_for_selector: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("h3") to be visible
+
+2026-01-21 15:23:45,454 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=a3db6bd9-f05c-4f40-b3e9-e78a65096805&rtc=24&PRoleId=10: Page.wait_for_selector: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("h3") to be visible
+
+2026-01-21 15:23:45,513 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_3_9769.png
+2026-01-21 15:23:45,513 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_3_9769.png
+2026-01-21 15:23:45,549 - pams_scraper.details - INFO - Batch complete. Total details: 15
+2026-01-21 15:23:45,549 - pams_scraper.details - INFO - Batch complete. Total details: 15
+2026-01-21 15:23:45,549 - pams_scraper.details - INFO - Processing batch 3 (8 pages)
+2026-01-21 15:23:45,549 - pams_scraper.details - INFO - Processing batch 3 (8 pages)
+2026-01-21 15:23:57,984 - pams_scraper.details - INFO - Scraped details for DE-SC0019055
+2026-01-21 15:23:57,984 - pams_scraper.details - INFO - Scraped details for DE-SC0019055
+2026-01-21 15:23:57,985 - pams_scraper.details - INFO - Scraped details for DE-SC0019671
+2026-01-21 15:23:57,985 - pams_scraper.details - INFO - Scraped details for DE-SC0019671
+2026-01-21 15:23:57,987 - pams_scraper.details - INFO - Scraped details for DE-SC0022993
+2026-01-21 15:23:57,987 - pams_scraper.details - INFO - Scraped details for DE-SC0022993
+2026-01-21 15:23:57,988 - pams_scraper.details - INFO - Scraped details for DE-SC0025227
+2026-01-21 15:23:57,988 - pams_scraper.details - INFO - Scraped details for DE-SC0025227
+2026-01-21 15:24:02,259 - pams_scraper.details - INFO - Scraped details for DE-SC0021173
+2026-01-21 15:24:02,259 - pams_scraper.details - INFO - Scraped details for DE-SC0021173
+2026-01-21 15:24:04,592 - pams_scraper.details - INFO - Scraped details for DE-SC0025236
+2026-01-21 15:24:04,592 - pams_scraper.details - INFO - Scraped details for DE-SC0025236
+2026-01-21 15:24:04,792 - pams_scraper.details - INFO - Scraped details for DE-SC0020287
+2026-01-21 15:24:04,792 - pams_scraper.details - INFO - Scraped details for DE-SC0020287
+2026-01-21 15:24:13,149 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=01b40adf-c5c8-4042-9619-3ddc210ae59e&rtc=24&PRoleId=10: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=01b40adf-c5c8-4042-9619-3ddc210ae59e&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=01b40adf-c5c8-4042-9619-3ddc210ae59e&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:24:13,149 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=01b40adf-c5c8-4042-9619-3ddc210ae59e&rtc=24&PRoleId=10: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=01b40adf-c5c8-4042-9619-3ddc210ae59e&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=01b40adf-c5c8-4042-9619-3ddc210ae59e&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:24:13,333 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_4255.png
+2026-01-21 15:24:13,333 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_4255.png
+2026-01-21 15:24:13,333 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=01b40adf-c5c8-4042-9619-3ddc210ae59e&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:24:13,333 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=01b40adf-c5c8-4042-9619-3ddc210ae59e&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:24:22,971 - pams_scraper.details - INFO - Scraped details for DE-SC0023386
+2026-01-21 15:24:22,971 - pams_scraper.details - INFO - Scraped details for DE-SC0023386
+2026-01-21 15:24:23,003 - pams_scraper.details - INFO - Batch complete. Total details: 23
+2026-01-21 15:24:23,003 - pams_scraper.details - INFO - Batch complete. Total details: 23
+2026-01-21 15:24:23,003 - pams_scraper.details - INFO - Processing batch 4 (8 pages)
+2026-01-21 15:24:23,003 - pams_scraper.details - INFO - Processing batch 4 (8 pages)
+2026-01-21 15:24:34,115 - pams_scraper.details - INFO - Scraped details for DE-SC0024609
+2026-01-21 15:24:34,115 - pams_scraper.details - INFO - Scraped details for DE-SC0024609
+2026-01-21 15:24:34,122 - pams_scraper.details - INFO - Scraped details for DE-SC0021266
+2026-01-21 15:24:34,122 - pams_scraper.details - INFO - Scraped details for DE-SC0021266
+2026-01-21 15:24:38,482 - pams_scraper.details - INFO - Scraped details for DE-SC0023219
+2026-01-21 15:24:38,482 - pams_scraper.details - INFO - Scraped details for DE-SC0023219
+2026-01-21 15:24:38,691 - pams_scraper.details - INFO - Scraped details for DE-SC0021005
+2026-01-21 15:24:38,691 - pams_scraper.details - INFO - Scraped details for DE-SC0021005
+2026-01-21 15:24:38,695 - pams_scraper.details - INFO - Scraped details for DE-SC0005397
+2026-01-21 15:24:38,695 - pams_scraper.details - INFO - Scraped details for DE-SC0005397
+2026-01-21 15:24:39,468 - pams_scraper.details - INFO - Scraped details for DE-SC0021040
+2026-01-21 15:24:39,468 - pams_scraper.details - INFO - Scraped details for DE-SC0021040
+2026-01-21 15:24:49,572 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=e26a274f-6d4e-44bf-819a-ee93ab36cb8f&rtc=24&PRoleId=10: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=e26a274f-6d4e-44bf-819a-ee93ab36cb8f&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=e26a274f-6d4e-44bf-819a-ee93ab36cb8f&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:24:49,572 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=e26a274f-6d4e-44bf-819a-ee93ab36cb8f&rtc=24&PRoleId=10: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=e26a274f-6d4e-44bf-819a-ee93ab36cb8f&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=e26a274f-6d4e-44bf-819a-ee93ab36cb8f&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:24:49,577 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=8a59094f-496e-4337-89b4-d632e2b3a82d&rtc=24&PRoleId=10: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=8a59094f-496e-4337-89b4-d632e2b3a82d&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=8a59094f-496e-4337-89b4-d632e2b3a82d&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:24:49,577 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=8a59094f-496e-4337-89b4-d632e2b3a82d&rtc=24&PRoleId=10: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=8a59094f-496e-4337-89b4-d632e2b3a82d&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=8a59094f-496e-4337-89b4-d632e2b3a82d&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:24:49,703 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_6407.png
+2026-01-21 15:24:49,703 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_6407.png
+2026-01-21 15:24:49,703 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=e26a274f-6d4e-44bf-819a-ee93ab36cb8f&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:24:49,703 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=e26a274f-6d4e-44bf-819a-ee93ab36cb8f&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:24:49,703 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_1450.png
+2026-01-21 15:24:49,703 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_1450.png
+2026-01-21 15:24:49,703 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=8a59094f-496e-4337-89b4-d632e2b3a82d&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:24:49,703 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=8a59094f-496e-4337-89b4-d632e2b3a82d&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:24:59,461 - pams_scraper.details - INFO - Scraped details for DE-FG02-07ER46426
+2026-01-21 15:24:59,461 - pams_scraper.details - INFO - Scraped details for DE-FG02-07ER46426
+2026-01-21 15:25:00,687 - pams_scraper.details - INFO - Scraped details for DE-SC0019370
+2026-01-21 15:25:00,687 - pams_scraper.details - INFO - Scraped details for DE-SC0019370
+2026-01-21 15:25:00,694 - pams_scraper.details - INFO - Batch complete. Total details: 31
+2026-01-21 15:25:00,694 - pams_scraper.details - INFO - Batch complete. Total details: 31
+2026-01-21 15:25:00,695 - pams_scraper.details - INFO - Processing batch 5 (8 pages)
+2026-01-21 15:25:00,695 - pams_scraper.details - INFO - Processing batch 5 (8 pages)
+2026-01-21 15:25:12,969 - pams_scraper.details - INFO - Scraped details for DE-SC0010596
+2026-01-21 15:25:12,969 - pams_scraper.details - INFO - Scraped details for DE-SC0010596
+2026-01-21 15:25:18,318 - pams_scraper.details - INFO - Scraped details for DE-SC0022028
+2026-01-21 15:25:18,318 - pams_scraper.details - INFO - Scraped details for DE-SC0022028
+2026-01-21 15:25:18,509 - pams_scraper.details - INFO - Scraped details for DE-SC0023095
+2026-01-21 15:25:18,509 - pams_scraper.details - INFO - Scraped details for DE-SC0023095
+2026-01-21 15:25:18,605 - pams_scraper.details - INFO - Scraped details for DE-SC0021360
+2026-01-21 15:25:18,605 - pams_scraper.details - INFO - Scraped details for DE-SC0021360
+2026-01-21 15:25:18,882 - pams_scraper.details - INFO - Scraped details for DE-SC0024548
+2026-01-21 15:25:18,882 - pams_scraper.details - INFO - Scraped details for DE-SC0024548
+2026-01-21 15:25:18,883 - pams_scraper.details - INFO - Scraped details for DE-SC0023257
+2026-01-21 15:25:18,883 - pams_scraper.details - INFO - Scraped details for DE-SC0023257
+2026-01-21 15:25:19,221 - pams_scraper.details - INFO - Scraped details for DE-SC0019170
+2026-01-21 15:25:19,221 - pams_scraper.details - INFO - Scraped details for DE-SC0019170
+2026-01-21 15:25:19,507 - pams_scraper.details - INFO - Scraped details for DE-SC0025008
+2026-01-21 15:25:19,507 - pams_scraper.details - INFO - Scraped details for DE-SC0025008
+2026-01-21 15:25:19,512 - pams_scraper.details - INFO - Batch complete. Total details: 39
+2026-01-21 15:25:19,512 - pams_scraper.details - INFO - Batch complete. Total details: 39
+2026-01-21 15:25:19,512 - pams_scraper.details - INFO - Processing batch 6 (8 pages)
+2026-01-21 15:25:19,512 - pams_scraper.details - INFO - Processing batch 6 (8 pages)
+2026-01-21 15:25:30,760 - pams_scraper.details - INFO - Scraped details for DE-SC0024922
+2026-01-21 15:25:30,760 - pams_scraper.details - INFO - Scraped details for DE-SC0024922
+2026-01-21 15:25:30,764 - pams_scraper.details - INFO - Scraped details for DE-SC0023408
+2026-01-21 15:25:30,764 - pams_scraper.details - INFO - Scraped details for DE-SC0023408
+2026-01-21 15:25:36,388 - pams_scraper.details - INFO - Scraped details for DE-SC0006498
+2026-01-21 15:25:36,388 - pams_scraper.details - INFO - Scraped details for DE-SC0006498
+2026-01-21 15:25:36,608 - pams_scraper.details - INFO - Scraped details for DE-SC0023602
+2026-01-21 15:25:36,608 - pams_scraper.details - INFO - Scraped details for DE-SC0023602
+2026-01-21 15:25:36,662 - pams_scraper.details - INFO - Scraped details for DE-SC0023185
+2026-01-21 15:25:36,662 - pams_scraper.details - INFO - Scraped details for DE-SC0023185
+2026-01-21 15:25:36,919 - pams_scraper.details - INFO - Scraped details for DE-SC0024923
+2026-01-21 15:25:36,919 - pams_scraper.details - INFO - Scraped details for DE-SC0024923
+2026-01-21 15:25:38,605 - pams_scraper.details - INFO - Scraped details for DE-SC0023260
+2026-01-21 15:25:38,605 - pams_scraper.details - INFO - Scraped details for DE-SC0023260
+2026-01-21 15:25:39,882 - pams_scraper.details - INFO - Scraped details for DE-FG02-07ER46474
+2026-01-21 15:25:39,882 - pams_scraper.details - INFO - Scraped details for DE-FG02-07ER46474
+2026-01-21 15:25:39,886 - pams_scraper.details - INFO - Batch complete. Total details: 47
+2026-01-21 15:25:39,886 - pams_scraper.details - INFO - Batch complete. Total details: 47
+2026-01-21 15:25:39,886 - pams_scraper.details - INFO - Processing batch 7 (8 pages)
+2026-01-21 15:25:39,886 - pams_scraper.details - INFO - Processing batch 7 (8 pages)
+2026-01-21 15:25:50,041 - pams_scraper.details - INFO - Scraped details for DE-SC0020127
+2026-01-21 15:25:50,041 - pams_scraper.details - INFO - Scraped details for DE-SC0020127
+2026-01-21 15:25:55,717 - pams_scraper.details - INFO - Scraped details for DE-SC0021629
+2026-01-21 15:25:55,717 - pams_scraper.details - INFO - Scraped details for DE-SC0021629
+2026-01-21 15:25:55,721 - pams_scraper.details - INFO - Scraped details for DE-SC0021551
+2026-01-21 15:25:55,721 - pams_scraper.details - INFO - Scraped details for DE-SC0021551
+2026-01-21 15:25:56,375 - pams_scraper.details - INFO - Scraped details for DE-SC0024433
+2026-01-21 15:25:56,375 - pams_scraper.details - INFO - Scraped details for DE-SC0024433
+2026-01-21 15:25:56,441 - pams_scraper.details - INFO - Scraped details for DE-SC0021135
+2026-01-21 15:25:56,441 - pams_scraper.details - INFO - Scraped details for DE-SC0021135
+2026-01-21 15:25:56,882 - pams_scraper.details - INFO - Scraped details for DE-SC0022195
+2026-01-21 15:25:56,882 - pams_scraper.details - INFO - Scraped details for DE-SC0022195
+2026-01-21 15:26:06,708 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=33823dd8-e29a-480d-89da-bbd9556b70ce&rtc=24&PRoleId=10: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=33823dd8-e29a-480d-89da-bbd9556b70ce&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=33823dd8-e29a-480d-89da-bbd9556b70ce&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:26:06,708 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=33823dd8-e29a-480d-89da-bbd9556b70ce&rtc=24&PRoleId=10: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=33823dd8-e29a-480d-89da-bbd9556b70ce&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=33823dd8-e29a-480d-89da-bbd9556b70ce&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:26:06,847 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_1607.png
+2026-01-21 15:26:06,847 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_1607.png
+2026-01-21 15:26:06,847 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=33823dd8-e29a-480d-89da-bbd9556b70ce&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:26:06,847 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=33823dd8-e29a-480d-89da-bbd9556b70ce&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:26:16,506 - pams_scraper.details - INFO - Scraped details for DE-SC0024914
+2026-01-21 15:26:16,506 - pams_scraper.details - INFO - Scraped details for DE-SC0024914
+2026-01-21 15:26:17,982 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=cf758e89-579c-4fec-ae91-792deb74d457&rtc=24&PRoleId=10: Page.goto: net::ERR_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=cf758e89-579c-4fec-ae91-792deb74d457&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=cf758e89-579c-4fec-ae91-792deb74d457&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:26:17,982 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=cf758e89-579c-4fec-ae91-792deb74d457&rtc=24&PRoleId=10: Page.goto: net::ERR_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=cf758e89-579c-4fec-ae91-792deb74d457&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=cf758e89-579c-4fec-ae91-792deb74d457&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:26:18,127 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_5305.png
+2026-01-21 15:26:18,127 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_5305.png
+2026-01-21 15:26:18,127 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=cf758e89-579c-4fec-ae91-792deb74d457&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:26:18,127 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=cf758e89-579c-4fec-ae91-792deb74d457&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:26:24,039 - pams_scraper.details - INFO - Scraped details for DE-SC0012458
+2026-01-21 15:26:24,039 - pams_scraper.details - INFO - Scraped details for DE-SC0012458
+2026-01-21 15:26:24,047 - pams_scraper.details - INFO - Batch complete. Total details: 55
+2026-01-21 15:26:24,047 - pams_scraper.details - INFO - Batch complete. Total details: 55
+2026-01-21 15:26:24,047 - pams_scraper.details - INFO - Processing batch 8 (8 pages)
+2026-01-21 15:26:24,047 - pams_scraper.details - INFO - Processing batch 8 (8 pages)
+2026-01-21 15:26:34,684 - pams_scraper.details - INFO - Scraped details for DE-FG02-95ER54333
+2026-01-21 15:26:34,684 - pams_scraper.details - INFO - Scraped details for DE-FG02-95ER54333
+2026-01-21 15:26:40,348 - pams_scraper.details - INFO - Scraped details for DE-FG02-03ER46061
+2026-01-21 15:26:40,348 - pams_scraper.details - INFO - Scraped details for DE-FG02-03ER46061
+2026-01-21 15:26:40,352 - pams_scraper.details - INFO - Scraped details for DE-SC0020008
+2026-01-21 15:26:40,352 - pams_scraper.details - INFO - Scraped details for DE-SC0020008
+2026-01-21 15:26:40,430 - pams_scraper.details - INFO - Scraped details for DE-SC0023717
+2026-01-21 15:26:40,430 - pams_scraper.details - INFO - Scraped details for DE-SC0023717
+2026-01-21 15:26:40,530 - pams_scraper.details - INFO - Scraped details for DE-SC0013607
+2026-01-21 15:26:40,530 - pams_scraper.details - INFO - Scraped details for DE-SC0013607
+2026-01-21 15:26:42,407 - pams_scraper.details - INFO - Scraped details for 89243024SSC000118
+2026-01-21 15:26:42,407 - pams_scraper.details - INFO - Scraped details for 89243024SSC000118
+2026-01-21 15:26:42,484 - pams_scraper.details - INFO - Scraped details for DE-SC0024884
+2026-01-21 15:26:42,484 - pams_scraper.details - INFO - Scraped details for DE-SC0024884
+2026-01-21 15:26:42,718 - pams_scraper.details - INFO - Scraped details for DE-SC0019017
+2026-01-21 15:26:42,718 - pams_scraper.details - INFO - Scraped details for DE-SC0019017
+2026-01-21 15:26:42,722 - pams_scraper.details - INFO - Batch complete. Total details: 63
+2026-01-21 15:26:42,722 - pams_scraper.details - INFO - Batch complete. Total details: 63
+2026-01-21 15:26:42,722 - pams_scraper.details - INFO - Processing batch 9 (8 pages)
+2026-01-21 15:26:42,722 - pams_scraper.details - INFO - Processing batch 9 (8 pages)
+2026-01-21 15:26:51,575 - pams_scraper.details - INFO - Scraped details for DE-SC0012699
+2026-01-21 15:26:51,575 - pams_scraper.details - INFO - Scraped details for DE-SC0012699
+2026-01-21 15:26:51,589 - pams_scraper.details - INFO - Scraped details for DE-SC0023683
+2026-01-21 15:26:51,589 - pams_scraper.details - INFO - Scraped details for DE-SC0023683
+2026-01-21 15:26:51,613 - pams_scraper.details - INFO - Scraped details for DE-SC0021598
+2026-01-21 15:26:51,613 - pams_scraper.details - INFO - Scraped details for DE-SC0021598
+2026-01-21 15:26:51,690 - pams_scraper.details - INFO - Scraped details for DE-SC0024776
+2026-01-21 15:26:51,690 - pams_scraper.details - INFO - Scraped details for DE-SC0024776
+2026-01-21 15:26:57,379 - pams_scraper.details - INFO - Scraped details for DE-SC0024674
+2026-01-21 15:26:57,379 - pams_scraper.details - INFO - Scraped details for DE-SC0024674
+2026-01-21 15:26:57,384 - pams_scraper.details - INFO - Scraped details for 89243023SSC000116
+2026-01-21 15:26:57,384 - pams_scraper.details - INFO - Scraped details for 89243023SSC000116
+2026-01-21 15:26:57,687 - pams_scraper.details - INFO - Scraped details for DE-SC0024410
+2026-01-21 15:26:57,687 - pams_scraper.details - INFO - Scraped details for DE-SC0024410
+2026-01-21 15:26:58,116 - pams_scraper.details - INFO - Scraped details for DE-SC0018087
+2026-01-21 15:26:58,116 - pams_scraper.details - INFO - Scraped details for DE-SC0018087
+2026-01-21 15:26:58,121 - pams_scraper.details - INFO - Batch complete. Total details: 71
+2026-01-21 15:26:58,121 - pams_scraper.details - INFO - Batch complete. Total details: 71
+2026-01-21 15:26:58,121 - pams_scraper.details - INFO - Processing batch 10 (8 pages)
+2026-01-21 15:26:58,121 - pams_scraper.details - INFO - Processing batch 10 (8 pages)
+2026-01-21 15:27:08,538 - pams_scraper.details - INFO - Scraped details for DE-SC0021074
+2026-01-21 15:27:08,538 - pams_scraper.details - INFO - Scraped details for DE-SC0021074
+2026-01-21 15:27:08,582 - pams_scraper.details - INFO - Scraped details for DE-FG02-86ER53223
+2026-01-21 15:27:08,582 - pams_scraper.details - INFO - Scraped details for DE-FG02-86ER53223
+2026-01-21 15:27:08,756 - pams_scraper.details - INFO - Scraped details for DE-SC0021233
+2026-01-21 15:27:08,756 - pams_scraper.details - INFO - Scraped details for DE-SC0021233
+2026-01-21 15:27:08,783 - pams_scraper.details - INFO - Scraped details for DE-SC0022874
+2026-01-21 15:27:08,783 - pams_scraper.details - INFO - Scraped details for DE-SC0022874
+2026-01-21 15:27:08,833 - pams_scraper.details - INFO - Scraped details for DE-SC0021359
+2026-01-21 15:27:08,833 - pams_scraper.details - INFO - Scraped details for DE-SC0021359
+2026-01-21 15:27:08,878 - pams_scraper.details - INFO - Scraped details for 89243018SSC000006
+2026-01-21 15:27:08,878 - pams_scraper.details - INFO - Scraped details for 89243018SSC000006
+2026-01-21 15:27:10,631 - pams_scraper.details - INFO - Scraped details for DE-SC0021739
+2026-01-21 15:27:10,631 - pams_scraper.details - INFO - Scraped details for DE-SC0021739
+2026-01-21 15:27:14,598 - pams_scraper.details - INFO - Scraped details for DE-SC0021916
+2026-01-21 15:27:14,598 - pams_scraper.details - INFO - Scraped details for DE-SC0021916
+2026-01-21 15:27:14,603 - pams_scraper.details - INFO - Batch complete. Total details: 79
+2026-01-21 15:27:14,603 - pams_scraper.details - INFO - Batch complete. Total details: 79
+2026-01-21 15:27:14,706 - pams_scraper.details - INFO - Saved 79 details to /Users/ahsanaftab/Dmitri/scraper/data/award_details.csv
+2026-01-21 15:27:14,706 - pams_scraper.details - INFO - Saved 79 details to /Users/ahsanaftab/Dmitri/scraper/data/award_details.csv
+2026-01-21 15:27:14,706 - pams_scraper.details - INFO - Processing chunk 45 (25 URLs)
+2026-01-21 15:27:14,706 - pams_scraper.details - INFO - Processing chunk 45 (25 URLs)
+2026-01-21 15:27:15,876 - pams_scraper.details - INFO - Processing batch 1 (8 pages)
+2026-01-21 15:27:15,876 - pams_scraper.details - INFO - Processing batch 1 (8 pages)
+2026-01-21 15:27:25,867 - pams_scraper.details - INFO - Scraped details for DE-SC0023667
+2026-01-21 15:27:25,867 - pams_scraper.details - INFO - Scraped details for DE-SC0023667
+2026-01-21 15:27:25,956 - pams_scraper.details - INFO - Scraped details for DE-SCL0000160
+2026-01-21 15:27:25,956 - pams_scraper.details - INFO - Scraped details for DE-SCL0000160
+2026-01-21 15:27:25,970 - pams_scraper.details - INFO - Scraped details for DE-SC0023245
+2026-01-21 15:27:25,970 - pams_scraper.details - INFO - Scraped details for DE-SC0023245
+2026-01-21 15:27:26,869 - pams_scraper.details - INFO - Scraped details for DE-SC0021477
+2026-01-21 15:27:26,869 - pams_scraper.details - INFO - Scraped details for DE-SC0021477
+2026-01-21 15:27:31,945 - pams_scraper.details - INFO - Scraped details for DE-SC0023721
+2026-01-21 15:27:31,945 - pams_scraper.details - INFO - Scraped details for DE-SC0023721
+2026-01-21 15:27:32,138 - pams_scraper.details - INFO - Scraped details for DE-SCL0000159
+2026-01-21 15:27:32,138 - pams_scraper.details - INFO - Scraped details for DE-SCL0000159
+2026-01-21 15:27:54,103 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=a696e6b3-06f4-4e8c-b5bf-9dd8db45899c&rtc=24&PRoleId=10: Page.goto: net::ERR_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=a696e6b3-06f4-4e8c-b5bf-9dd8db45899c&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=a696e6b3-06f4-4e8c-b5bf-9dd8db45899c&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:27:54,103 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=a696e6b3-06f4-4e8c-b5bf-9dd8db45899c&rtc=24&PRoleId=10: Page.goto: net::ERR_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=a696e6b3-06f4-4e8c-b5bf-9dd8db45899c&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=a696e6b3-06f4-4e8c-b5bf-9dd8db45899c&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:27:54,107 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=2dff1f27-b897-46af-a948-e3bf8a05e567&rtc=24&PRoleId=10: Page.goto: net::ERR_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=2dff1f27-b897-46af-a948-e3bf8a05e567&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=2dff1f27-b897-46af-a948-e3bf8a05e567&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:27:54,107 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=2dff1f27-b897-46af-a948-e3bf8a05e567&rtc=24&PRoleId=10: Page.goto: net::ERR_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=2dff1f27-b897-46af-a948-e3bf8a05e567&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=2dff1f27-b897-46af-a948-e3bf8a05e567&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:27:54,242 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_3499.png
+2026-01-21 15:27:54,242 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_3499.png
+2026-01-21 15:27:54,242 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=a696e6b3-06f4-4e8c-b5bf-9dd8db45899c&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:27:54,242 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=a696e6b3-06f4-4e8c-b5bf-9dd8db45899c&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:27:54,243 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_1504.png
+2026-01-21 15:27:54,243 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_1504.png
+2026-01-21 15:27:54,243 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=2dff1f27-b897-46af-a948-e3bf8a05e567&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:27:54,243 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=2dff1f27-b897-46af-a948-e3bf8a05e567&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:28:03,955 - pams_scraper.details - INFO - Scraped details for DE-SC0022250
+2026-01-21 15:28:03,955 - pams_scraper.details - INFO - Scraped details for DE-SC0022250
+2026-01-21 15:28:04,456 - pams_scraper.details - INFO - Scraped details for DE-SC0021577
+2026-01-21 15:28:04,456 - pams_scraper.details - INFO - Scraped details for DE-SC0021577
+2026-01-21 15:28:04,464 - pams_scraper.details - INFO - Batch complete. Total details: 8
+2026-01-21 15:28:04,464 - pams_scraper.details - INFO - Batch complete. Total details: 8
+2026-01-21 15:28:04,464 - pams_scraper.details - INFO - Processing batch 2 (8 pages)
+2026-01-21 15:28:04,464 - pams_scraper.details - INFO - Processing batch 2 (8 pages)
+2026-01-21 15:28:14,778 - pams_scraper.details - INFO - Scraped details for DE-SC0021161
+2026-01-21 15:28:14,778 - pams_scraper.details - INFO - Scraped details for DE-SC0021161
+2026-01-21 15:28:15,745 - pams_scraper.details - INFO - Scraped details for DE-SC0021470
+2026-01-21 15:28:15,745 - pams_scraper.details - INFO - Scraped details for DE-SC0021470
+2026-01-21 15:28:15,836 - pams_scraper.details - INFO - Scraped details for DE-SC0021871
+2026-01-21 15:28:15,836 - pams_scraper.details - INFO - Scraped details for DE-SC0021871
+2026-01-21 15:28:20,017 - pams_scraper.details - INFO - Scraped details for DE-SCL0000158
+2026-01-21 15:28:20,017 - pams_scraper.details - INFO - Scraped details for DE-SCL0000158
+2026-01-21 15:28:20,227 - pams_scraper.details - INFO - Scraped details for DE-SC0021573
+2026-01-21 15:28:20,227 - pams_scraper.details - INFO - Scraped details for DE-SC0021573
+2026-01-21 15:28:20,231 - pams_scraper.details - INFO - Scraped details for DE-SC0021576
+2026-01-21 15:28:20,231 - pams_scraper.details - INFO - Scraped details for DE-SC0021576
+2026-01-21 15:28:20,567 - pams_scraper.details - INFO - Scraped details for DE-SC0020272
+2026-01-21 15:28:20,567 - pams_scraper.details - INFO - Scraped details for DE-SC0020272
+2026-01-21 15:28:20,646 - pams_scraper.details - INFO - Scraped details for DE-FC02-06ER54873
+2026-01-21 15:28:20,646 - pams_scraper.details - INFO - Scraped details for DE-FC02-06ER54873
+2026-01-21 15:28:20,650 - pams_scraper.details - INFO - Batch complete. Total details: 16
+2026-01-21 15:28:20,650 - pams_scraper.details - INFO - Batch complete. Total details: 16
+2026-01-21 15:28:20,650 - pams_scraper.details - INFO - Processing batch 3 (8 pages)
+2026-01-21 15:28:20,650 - pams_scraper.details - INFO - Processing batch 3 (8 pages)
+2026-01-21 15:28:30,307 - pams_scraper.details - INFO - Scraped details for DE-SC0015805
+2026-01-21 15:28:30,307 - pams_scraper.details - INFO - Scraped details for DE-SC0015805
+2026-01-21 15:28:36,422 - pams_scraper.details - INFO - Scraped details for DE-SC0016934
+2026-01-21 15:28:36,422 - pams_scraper.details - INFO - Scraped details for DE-SC0016934
+2026-01-21 15:28:36,426 - pams_scraper.details - INFO - Scraped details for DE-SC0019669
+2026-01-21 15:28:36,426 - pams_scraper.details - INFO - Scraped details for DE-SC0019669
+2026-01-21 15:28:36,496 - pams_scraper.details - INFO - Scraped details for DE-SC0016257
+2026-01-21 15:28:36,496 - pams_scraper.details - INFO - Scraped details for DE-SC0016257
+2026-01-21 15:28:37,053 - pams_scraper.details - INFO - Scraped details for DE-SC0020159
+2026-01-21 15:28:37,053 - pams_scraper.details - INFO - Scraped details for DE-SC0020159
+2026-01-21 15:28:37,077 - pams_scraper.details - INFO - Scraped details for DE-SC0015824
+2026-01-21 15:28:37,077 - pams_scraper.details - INFO - Scraped details for DE-SC0015824
+2026-01-21 15:28:37,281 - pams_scraper.details - INFO - Scraped details for DE-SC0018831
+2026-01-21 15:28:37,281 - pams_scraper.details - INFO - Scraped details for DE-SC0018831
+2026-01-21 15:28:47,044 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=9556026f-32e2-4970-8ae5-6538e709d162&rtc=24&PRoleId=10: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=9556026f-32e2-4970-8ae5-6538e709d162&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=9556026f-32e2-4970-8ae5-6538e709d162&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:28:47,044 - pams_scraper.details - ERROR - Error scraping https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=9556026f-32e2-4970-8ae5-6538e709d162&rtc=24&PRoleId=10: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=9556026f-32e2-4970-8ae5-6538e709d162&rtc=24&PRoleId=10
+Call log:
+  - navigating to "https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=9556026f-32e2-4970-8ae5-6538e709d162&rtc=24&PRoleId=10", waiting until "domcontentloaded"
+
+2026-01-21 15:28:47,195 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_7603.png
+2026-01-21 15:28:47,195 - pams_scraper.details - INFO - Saved error screenshot to /Users/ahsanaftab/Dmitri/scraper/logs/error_0_7603.png
+2026-01-21 15:28:47,195 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=9556026f-32e2-4970-8ae5-6538e709d162&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:28:47,195 - pams_scraper.details - INFO - Retrying https://pamspublic.science.energy.gov/WebPAMSExternal/Interface/Common/ViewPublicAbstract.aspx?rv=9556026f-32e2-4970-8ae5-6538e709d162&rtc=24&PRoleId=10 (attempt 1/3)
+2026-01-21 15:28:57,094 - pams_scraper.details - INFO - Scraped details for DE-SC0019254
+2026-01-21 15:28:57,094 - pams_scraper.details - INFO - Scraped details for DE-SC0019254
+2026-01-21 15:28:57,101 - pams_scraper.details - INFO - Batch complete. Total details: 24
+2026-01-21 15:28:57,101 - pams_scraper.details - INFO - Batch complete. Total details: 24
+2026-01-21 15:28:57,101 - pams_scraper.details - INFO - Processing batch 4 (1 pages)
+2026-01-21 15:28:57,101 - pams_scraper.details - INFO - Processing batch 4 (1 pages)
+2026-01-21 15:29:05,529 - pams_scraper.details - INFO - Scraped details for DE-SC0015079
+2026-01-21 15:29:05,529 - pams_scraper.details - INFO - Scraped details for DE-SC0015079
+2026-01-21 15:29:05,533 - pams_scraper.details - INFO - Batch complete. Total details: 25
+2026-01-21 15:29:05,533 - pams_scraper.details - INFO - Batch complete. Total details: 25
+2026-01-21 15:29:05,594 - pams_scraper.details - INFO - Saved 25 details to /Users/ahsanaftab/Dmitri/scraper/data/award_details.csv
+2026-01-21 15:29:05,594 - pams_scraper.details - INFO - Saved 25 details to /Users/ahsanaftab/Dmitri/scraper/data/award_details.csv
+2026-01-21 15:29:05,594 - pams_scraper.details - INFO - Details scraping complete. Total: 3544
+2026-01-21 15:29:05,594 - pams_scraper.details - INFO - Details scraping complete. Total: 3544
+2026-01-21 15:29:05,595 - pams_scraper.cli - INFO - Successfully scraped 3544 award details
+2026-01-21 15:29:05,595 - pams_scraper.cli - INFO - Successfully scraped 3544 award details
