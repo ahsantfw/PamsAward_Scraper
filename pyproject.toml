@@ -1,0 +1,16 @@
+[project]
+name = "pams-scraper"
+version = "0.1.0"
+description = "Playwright-based scraper for DOE PAMS award listings and details"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "playwright>=1.41.0",
+]
+
+[project.scripts]
+pams-scrape = "pams_scraper.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
